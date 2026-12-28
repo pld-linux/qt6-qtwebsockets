@@ -50,7 +50,7 @@
 %bcond_with	avx				# use AVX instructions (Intel since Sandy Bridge, AMD since Bulldozer)
 %bcond_with	avx2				# use AVX2 instructions (Intel since Haswell)
 # -- build system
-%bcond_without	samurai				# use ninja instead of samurai
+%bcond_with	samurai				# use ninja instead of samurai
 %bcond_with	bootstrap			# bootstrap build
 
 %if %{with bootstrap}
